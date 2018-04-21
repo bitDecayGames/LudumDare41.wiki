@@ -27,6 +27,10 @@
 
 **Card** = a single card in-game with a unique id, a type, a priority, and a description
 
+**Card Set** = the set of cards used to construct a player's Deck
+
+**Deck** = a player's instance of a Card Set with priorities
+
 **Hand** = a group of five cards that the player has to choose from each turn, aka: Valid Inputs
 
 
