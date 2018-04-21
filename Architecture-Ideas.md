@@ -1,6 +1,8 @@
 
 # Vocab:
 
+**Tick** = A given cycle of the game. One tick represents one sequence of players submitting their card selections and the game server calculating the result of each player's selection.
+
 **Action** = a logical representation of an event in the game (the smallest unit of event that happens in game) which is marked as complete when the animation finishes
 
 **Step** = a list of actions that are executed in parallel which is marked as completed when all of its actions are completed
