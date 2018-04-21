@@ -33,6 +33,9 @@
 
 **Hand** = a group of five cards that the player has to choose from each turn, aka: Valid Inputs
 
+**Update Stream** = the websocket that handles notifications to the client to trigger WebAPI calls
+
+**Web API** = the set of REST endpoints available to the client from the server to serve up game data
 
 # Behavior
 
