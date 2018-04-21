@@ -25,6 +25,9 @@
 
 **Game Board** = a width and a height and a list of Tiles, a game board should not be allowed to be in an invalid state (two tiles on the same coordinate)
 
+**Card** = a single card in-game with a unique id, a type, a priority, and a description
+
+**Hand** = a group of five cards that the player has to choose from each turn, aka: Valid Inputs
 
 
 # Behavior
