@@ -9,7 +9,9 @@
 
 **Step Sequence** = a list of steps that happen in a specific front to back order with a slight delay between each step and waits for each step to complete before moving to the next step
 
-**State** = the complete state of the game at any given time (positions of players, game board, all other actors) a game state should never enter an invalid state (two players occupying the same space). A state must meet the qualifications of not requiring any other information to proceed with playing the game forward from that point. As in, storing the individual game states after each turn would allow you to start the game at any of those states and begin playing from that point forward (think chess board state)
+**Game State** = the complete state of the game at any given time (positions of players, game board, all other actors) a game state should never enter an invalid state (two players occupying the same space). A state must meet the qualifications of not requiring any other information to proceed with playing the game forward from that point. As in, storing the individual game states after each turn would allow you to start the game at any of those states and begin playing from that point forward (think chess board state)
+
+**Sanitized Game State** = a subset of information of a Game State that is targeted at a specific user
 
 **Valid Input** = a card that is allowed to be selected by the player
 
